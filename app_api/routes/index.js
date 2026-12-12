@@ -72,6 +72,6 @@ router
     .route('/trips/:tripCode')
     .get(tripsController.tripsFindByCode)
     .put(authenticateJWT, tripsController.tripsUpdateTrip)
-    .delete(tripsController.tripsDeleteTrip);
+    .delete(authenticateJWT, tripsController.tripsDeleteTrip);
 
 module.exports = router;

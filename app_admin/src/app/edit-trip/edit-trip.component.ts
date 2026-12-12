@@ -56,6 +56,7 @@ export class EditTripComponent implements OnInit {
         next: (value: any) => {
           this.trip = value;
           // Populate our record into the form
+          value[0].start = value[0].start.split('T')[0]; // date box only takes yyyy-MM-dd, so drop the time
           this.editForm.patchValue(value[0]);
           if(!value)
           {

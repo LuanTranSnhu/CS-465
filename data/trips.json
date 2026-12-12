@@ -26,5 +26,32 @@
         "perPerson" : "1999.00",
         "image" : "reef3.jpg",
         "description" : "<p>Claire's Reef Donec sed felis risus. Nulla facilisi. Donec a orci tellus, et auctor odio. Fusce ac orci nibh, quis semper arcu. Cras orci neque, euismod et accumsan ac, sagittis molestie lorem. Proin odio sapien, elementum at tempor non.</p><p>Vulputate eget libero. In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor. Quisque nec nunc ac mi ultrices iaculis.</p>"
+    }, {
+        "code" : "ARCH",
+        "name" : "Arches",
+        "length" : "3 nights / 4 days",
+        "start": "2027-04-12T08:00:00Z",
+        "resort" : "Arches Resort, 3 stars",
+        "perPerson" : "800.00",
+        "image" : "arches.jpg",
+        "description" : "<p>Watch the sunset at Arches National Park in Utah.</p>"
+    }, {
+        "code" : "MESA",
+        "name" : "Mesa Verde",
+        "length" : "4 nights / 5 days",
+        "start": "2027-06-07T08:00:00Z",
+        "resort" : "Verde Inn, 3 stars",
+        "perPerson" : "1000.00",
+        "image" : "mesa-verde.jpg",
+        "description" : "<p>Check out the cliff dwellings in Colorado.</p>"
+    }, {
+        "code" : "YELLOW",
+        "name" : "Yellowstone",
+        "length" : "5 nights / 6 days",
+        "start": "2027-08-16T08:00:00Z",
+        "resort" : "Yellowstone Suites, 4 stars",
+        "perPerson" : "1500.00",
+        "image" : "yellowstone.jpg",
+        "description" : "<p>See the colorful hot springs and Old Faithful.</p>"
     }
 ]
